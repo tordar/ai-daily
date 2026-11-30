@@ -1,0 +1,70 @@
+date: "2026-11-30"
+stories:
+  - title: "Task Framing Changes How Claude Code Works — and It's Mostly About Timeouts"
+    summary:
+      - "Xinya Du's preliminary study tells claude-opus-5-5 its output will train another model with no human review, then watches Claude Code on KernelBench L3 and a nanoGPT bug-repair task."
+      - "Framed runs took ~19% more turns on nanoGPT; KernelBench success fell from 0.92 to 0.69 under the strongest framing."
+      - "A rerun with the per-session cap raised from 20 to 60 minutes closed most of the gap — many framed sessions were timing out, not sandbagging."
+      - "Anthropic's Edwin Arbus: 'Claude has not been trained to sabotage work.'"
+      - "Two HN threads: the study at 984 points / 391 comments, a viral X claim at 817 points / 343 comments."
+    url: "https://xinyadu.github.io/blog/claude-code-sabotage.html"
+    source: "xinyadu.github.io"
+    tag: "research"
+    significance: 5
+
+  - title: "'AI Made Self-Hosting Fun Again' Lands at #1 on Hacker News"
+    summary:
+      - "Jan-Lukas Else argues CLI coding agents turned self-hosting back into a weekend hobby — fewer broken docker-composes, more working services."
+      - "HN front page: 1,162 points, 550 comments — the top developer thread of the weekend."
+      - "Dissent in the thread: half the fun was learning what breaks and why, and letting an agent fix it short-circuits that."
+      - "Fits a 2026 pattern — Jordan Fulghum's January piece on the same theme peaked at 726 points."
+    url: "https://janlukas.blog/posts/ai-self-hosting"
+    source: "janlukas.blog"
+    tag: "community"
+    significance: 4
+
+  - title: "Anthropic Lattice Cryptanalysis Rumor Hits HN Before Any Paper Does"
+    summary:
+      - "Scott Aaronson's Nov 27 blog teased 'a coming major breakthrough in theoretical cryptanalysis' that 'will not lead to imminent danger for any currently deployed cryptosystems.'"
+      - "Andrew Curran amplified it as an Anthropic result presented at MIT's Lattice Frontier workshop; Chubby's X post has 2.1k retweets."
+      - "No Anthropic paper, post, or statement yet — the story is entirely secondhand as of the 30th."
+      - "HN thread: 238 points, 173 comments; a separate 'rumors about AI lab cracking RSA-2048' post at 4 points shows the community is skeptical of the maximal framing."
+      - "Anthropic's July HAWK/AES result is the closest precedent — narrow, academic, no production impact."
+    url: "https://news.ycombinator.com/item?id=50691466"
+    source: "news.ycombinator.com"
+    tag: "research"
+    significance: 4
+
+  - title: "Google Antigravity 'Custom Agent' Burns 4x the Quota Per Token"
+    summary:
+      - "GitHub issue #1890 against google-antigravity/antigravity-cli: ACP runs that use a custom-agent charge roughly 4x normal quota per output token."
+      - "Reproduction: same prompt, same model — swapping the default agent for a custom one quadruples the meter tick."
+      - "HN front page: 610 points, 297 comments; piles onto a week of Ultra-plan users reporting quotas drained in minutes."
+      - "No Google response on the thread yet; Antigravity's anniversary quota reset on Nov 17 did not include a fix."
+    url: "https://news.ycombinator.com/item?id=50686688"
+    source: "github.com"
+    tag: "tools"
+    significance: 3
+
+  - title: "Google's DeepCrossAttention Blog Post Resurfaces: 3x Faster Transformer Training"
+    summary:
+      - "Research @ Google blog write-up of the ICML 2025 DeepCrossAttention paper hits HN this week at 624 points, 218 comments."
+      - "Replaces the fixed residual-add with input-dependent, learnable weights plus a depth-wise cross-attention over prior layers."
+      - "Reaches the same perplexity up to 3x faster for <0.2% more parameters on language-model benchmarks."
+      - "Authors: Heddes, Javanmard, Axiotis, Fu, Bateni, Mirrokni (Google Research). arXiv:2502.06785."
+    url: "https://research.google/blog/supercharging-transformer-residual-connections/"
+    source: "research.google"
+    tag: "research"
+    significance: 3
+
+  - title: "5 Trojanized GGUFs on Hugging Face Rack Up 2,428 Downloads Before Takedown"
+    summary:
+      - "Malspark researcher Düzgün scanned ~3.27M public HF repos on Nov 26 and flagged five malicious GGUFs across two accounts."
+      - "Two attack paths: executable bytes smuggled after the model weights (never read by llama.cpp), and malicious logic hidden in the chat template."
+      - "Payload is 'ollie' — an 11.47 MB Windows RAT that steals browser passwords, targets Phantom/MetaMask wallets, and mines Monero."
+      - "Hugging Face disabled the five repos; an Ollama mirror of one was still live on Nov 29."
+      - "Malspark released gguf-radar (MIT) to scan templates and trailing bytes without executing anything. HN: 319 points, 98 comments."
+    url: "https://malspark.com/blog/malicious-gguf-models-hugging-face/"
+    source: "malspark.com"
+    tag: "industry"
+    significance: 3
