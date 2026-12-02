@@ -1,0 +1,67 @@
+date: "2026-12-02"
+stories:
+  - title: "AWS Launches Ergo, an Open-Weight Model for Agentic Coding"
+    summary:
+      - "Amazon unveiled Ergo at re:Invent 2026 on Dec 1 — an open-weight foundation model aimed at long-running coding and knowledge-work agents."
+      - "Available in Amazon Bedrock and runnable on customer infrastructure or Amazon SageMaker AI; weights published on Hugging Face under a free commercial license."
+      - "Debuts alongside Trainium3SR, an inference-chip pair pitched at faster agent-token throughput."
+      - "AWS's first real swing at the open-weights race since Nova — a direct competitor to gpt-oss, DeepSeek, and Mistral for self-hosted coding agents."
+    url: "https://www.aboutamazon.com/news/aws/aws-re-invent-2026-ai-news-updates"
+    source: "aboutamazon.com"
+    tag: "models"
+    significance: 5
+
+  - title: "AWS Greenlight Enforces Agent Rules from Outside the Agent"
+    summary:
+      - "Greenlight (preview): teams write agent policies in plain language, which compile to deterministic checks enforced outside the agent — so the agent can't disable them."
+      - "Shipped with AWS IAM for Agents, giving each agent its own identity so teams can audit which agent did what."
+      - "AgentCore's Policy Authoring was expanded in the same keynote to turn natural-language rules into Dogwood runtime policies."
+      - "A real governance primitive — orthogonal to tool permissions and prompt-level guardrails, which the AWS Builder blog has been arguing are insufficient for months."
+    url: "https://www.eweek.com/news/aws-reinvent-2026-keynote-ai/"
+    source: "eweek.com"
+    tag: "tools"
+    significance: 4
+
+  - title: "Claude Code Skills Are Eating GitHub Trending"
+    summary:
+      - "Eight of the top daily trending repos this week are Claude Code skill bundles — Claude-BugHunter (+1,587/day), obra/superpowers (+1,022/day), cathrynlavery/diagram-design (+897/day), mvanhorn/last30days-skill (+4,939/week)."
+      - "Covers red-team bug hunting, diagram generation, FFmpeg, Obsidian, Stitch, and deep research across Reddit/X."
+      - "Dev.to's 'Skills Are Eating GitHub Trending' hit the front page; James Bachini's 'Claude Code Skills Gold Rush' essay circulated widely."
+      - "Downside noted by critics: no code signing, no sandboxing, no review process beyond reading SKILL.md before install."
+    url: "https://github.com/trending?since=daily"
+    source: "github.com"
+    tag: "open-source"
+    significance: 4
+
+  - title: "OpenAI and AWS Deepen Partnership at re:Invent"
+    summary:
+      - "GPT-6 Cyber, OpenAI's security-tuned frontier model, will be available in Amazon Bedrock — a notable widening of OpenAI's distribution beyond Azure."
+      - "OpenAI will offer up to $25M in AWS credits for essential-services customers building on its models."
+      - "Positioned as a cybersecurity-focused expansion of the compute pact the two firms announced earlier this year."
+      - "Lands in the same keynote slot where AWS launched its own open-weight Ergo model — awkward optics, obvious hedging."
+    url: "https://www.aboutamazon.com/news/aws/aws-re-invent-2026-ai-news-updates"
+    source: "aboutamazon.com"
+    tag: "industry"
+    significance: 3
+
+  - title: "AWS Amplify Rebuilt Around One Command"
+    summary:
+      - "Fresh Amplify ships a single command that sets up hosting and backend, auto-detects 18 frameworks, and gets an app live in under a minute per AWS's demo."
+      - "Pitched squarely at the Vercel/Netlify DX gap that AWS has been losing on for years."
+      - "Ships alongside AI-native Quick Docs, Sheets, and Slides where humans and agents co-edit the same files."
+      - "Still in preview for the fastest path; general availability for the full new surface not yet dated."
+    url: "https://www.aboutamazon.com/news/aws/aws-re-invent-2026-ai-news-updates"
+    source: "aboutamazon.com"
+    tag: "tools"
+    significance: 3
+
+  - title: "Athena Goes DuckDB in Preview"
+    summary:
+      - "AWS is previewing a DuckDB-powered version of Athena at re:Invent."
+      - "Queries over 100 GB run up to 2x faster and cost up to 50% less than classic Athena, per AWS's own benchmarks."
+      - "Follows a year of community posts arguing DuckDB had eaten Athena's lunch for medium-size analytics."
+      - "Preview is free to try; pricing and GA date unannounced."
+    url: "https://www.eweek.com/news/aws-reinvent-2026-keynote-ai/"
+    source: "eweek.com"
+    tag: "tools"
+    significance: 3
