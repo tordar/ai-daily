@@ -1,0 +1,67 @@
+date: "2026-12-03"
+stories:
+  - title: "Frontier Labs Line Up Behind a Call for Washington to Set AI Guardrails"
+    summary:
+      - "Axios Dec 2 piece highlights an unusual convergence: Anthropic's Amodei, OpenAI's Altman and Brockman, and Google DeepMind's Hassabis have all publicly backed mandatory safety rules in the past week."
+      - "Amodei's September 'Pace the Frontier' essay keeps gathering endorsements — Altman posted on X that OpenAI would follow suit; Musk and Hassabis each said 'Dario is right.'"
+      - "Proposals on the table: third-party testing in four risk areas, independent evaluators with employee-level access, and government power to block deployments judged unsafe."
+      - "Framing shift: the AI race's leaders now say out loud that they do not trust themselves to self-regulate the frontier."
+    url: "https://www.axios.com/2026/12/02/anthropic-openai-google-ai-regulation-plea"
+    source: "axios.com"
+    tag: "industry"
+    significance: 5
+
+  - title: "Meta's Muse Charm Puts a $300 AI Keychain on Sale for the Holidays"
+    summary:
+      - "Meta's palm-sized Muse Charm — camera, mic, 5G, fingerprint sensor — begins December shipping after its Meta Connect reveal."
+      - "Priced around $300 per The Information; triggered by a fingerprint tap, it runs Meta's Muse agent without a phone."
+      - "Sensitive actions require explicit approval; reviewers are comparing it to a Tamagotchi for its always-on companion vibe."
+      - "Beats Jony Ive and OpenAI's own device to market — their rumored hardware is now slated for 2027."
+    url: "https://www.digitaltrends.com/wearables/metas-muse-charm-puts-an-ai-assistant-on-your-keychain-no-phone-required/"
+    source: "digitaltrends.com"
+    tag: "tools"
+    significance: 4
+
+  - title: "GPT-6.2 Astra Is the First Deployed Model to Trip OpenAI's Self-Improvement Alarm"
+    summary:
+      - "OpenAI's Nov 17 system card classifies GPT-6.2 Astra as 'High' for AI Self-Improvement under its Preparedness Framework — a first for an externally deployed model."
+      - "GPT-6.2 Sol stays below 'High'; Cybersecurity sits at 'Critical' and Bio/Chem at 'High' alongside the new rating."
+      - "AI Explained's Nov 19 video (2 weeks old, still trending) frames the launch as the proximate reason safety essays are landing in Congress."
+      - "Self-reported rating — not an outside audit — fueling the regulation debate that spilled into the Axios Dec 2 piece."
+    url: "https://openai.com/index/gpt-6-astra/"
+    source: "openai.com"
+    tag: "models"
+    significance: 4
+
+  - title: "Apple Signs Nine-Figure Deals With AP, WaPo, and CNN to Feed Siri"
+    summary:
+      - "Reports emerging Dec 1–2: Apple has closed licensing deals with AP, Washington Post, CNN, and USA Today for Siri's AI answers."
+      - "Starting pool around $100M, with per-use payouts rather than typical flat-fee AI licensing."
+      - "Resolves (partially) the publisher-AI standoff: Google's AI Overviews and OpenAI's ChatGPT Search have been accused of ingesting content without pay."
+      - "Still unresolved: how smaller outlets and non-partners fare, and whether payouts scale with actual Siri usage."
+    url: "https://www.inc.com/jason-aten/apple-is-trying-to-solve-the-problem-every-other-ai-company-helped-create/91446323"
+    source: "inc.com"
+    tag: "industry"
+    significance: 3
+
+  - title: "Kimi K3.1 Pro Climbs to the Top of Open-Weights Leaderboards"
+    summary:
+      - "Moonshot's Kimi K3.1 Pro sits #1 on the BenchLM Nov 10 open-weight ranking at 74.6, ahead of Kimi K3 (69.3) and Ling 3.1 Flash (65.3)."
+      - "2.8T-parameter MoE with 104B active parameters; weights released on Hugging Face Nov 4 after an Oct 23 initial drop."
+      - "r/LocalLLaMA reaction: strong agentic coding scores, cheap to run at scale, now the de facto open option to pair with Claude Code harnesses."
+      - "Notable gap: no new DeepSeek, Qwen, or GLM release has answered it since early November."
+    url: "https://huggingface.co/moonshotai"
+    source: "huggingface.co"
+    tag: "open-source"
+    significance: 3
+
+  - title: "SpaceX and Nvidia Push Vera Rubin Into Orbit"
+    summary:
+      - "SpaceXAI's first-generation Starmind satellite will be built on an optimized Nvidia Vera Rubin NVL72 rack — the same hardware now powering terrestrial Grok training."
+      - "Nvidia's Space-1 Vera Rubin Module claims up to 25x the AI compute of an H100 for in-orbit inference."
+      - "Initial launch targeted for Q4 2027; 'significant scale' not expected until 2028, and the whole plan rides on Starship cadence."
+      - "Pitch: orbital data centers for sovereign-free compute, plus latency-tolerant batch training on solar-abundant platforms."
+    url: "https://nvidianews.nvidia.com/news/spacexai-adopts-nvidia-vera-cpu-to-accelerate-agentic-ai-at-massive-scale"
+    source: "nvidia.com"
+    tag: "industry"
+    significance: 3
