@@ -1,0 +1,56 @@
+date: "2026-12-04"
+stories:
+  - title: "AWS Puts Claude Inside Customer Data Centers, Isolated by Nitro v7"
+    summary:
+      - "AWS and Anthropic unveiled on-premises Claude via AWS AI Factories at re:Invent on Dec 1 — the first time Claude runs inside customer facilities."
+      - "Nitro v7 is pitched as the isolation layer: AWS says neither Amazon nor Anthropic can see customer prompts, outputs, or uploads."
+      - "Customers supply space and power; AWS deploys and manages the stack (Trainium, Nvidia GPUs, networking, Bedrock), deployment estimated at 3–6 months."
+      - "Lands the same week as Claude Managed Agents for Amazon Bedrock, now in preview across 14 regions with AWS running the agent runtime."
+    url: "https://www.anthropic.com/news"
+    source: "anthropic.com"
+    tag: "industry"
+    significance: 5
+
+  - title: "Google DeepMind Open-Sources CellGemma, a Biology Model That Runs on One GPU"
+    summary:
+      - "Dec 1 release under Apache 2.0 on Hugging Face; predicts how human cells respond to candidate drugs."
+      - "Built on Gemma 4 E4B (~4B parameters) — one-sixth the size of last year's C2S-Scale 27B — runs on a single workstation GPU."
+      - "Trained on 564M+ cell states; DeepMind reports ~50% more biological signal captured than a population-average baseline, beating it on all 32 evaluations."
+      - "Lab test flagged drugs that helped GPNMB-targeting CAR T cells kill tumor cells they otherwise missed; invites research team collaborations."
+    url: "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/"
+    source: "blog.google"
+    tag: "research"
+    significance: 4
+
+  - title: "Ai2 Drops Olmicro — Five Fully Open Hybrid Models From 275M to 2.7B"
+    summary:
+      - "Nov 30 launch of a Gated DeltaNet / full-attention hybrid family (4:1 layer ratio), up to 64K context."
+      - "Ai2 publishes training data, code, evals and 1,707 intermediate checkpoints — pitched as a modern Pythia for open research."
+      - "Olmicro 2.7B hits 56.5 average across five task clusters (vs. SmolLM3 3B at 56.7); trails math/code-heavy base models."
+      - "Not yet integrated into transformers or vLLM — Ai2 ships plugins for both in the GitHub repo. First of four drops in a 'Beyond the Model' week."
+    url: "https://allenai.org/blog/olmohybrid"
+    source: "allenai.org"
+    tag: "open-source"
+    significance: 3
+
+  - title: "NVIDIA Unveils Nemotron 4 and a Decision Model Built for Multi-Agent Routing"
+    summary:
+      - "At GTC Washington DC on Dec 1, NVIDIA announced Nemotron 4 as its new frontier model for coding and agents, plus the open Nemotron 3.5 Decision (8B)."
+      - "Decision is a post-trainable classifier meant to run inside multi-agent workflows for routing and gating — small, cheap, specialized."
+      - "Ships alongside GR00T 2 for robotics as part of a broader open-models bundle for enterprise, biology, and robotics."
+      - "Nemotron 4 Super, Ultra, and Lightning variants slated for early 2027."
+    url: "https://blogs.nvidia.com/blog/open-models/"
+    source: "nvidia.com"
+    tag: "models"
+    significance: 3
+
+  - title: "OpenEuroLLM Opens Prelude 9B Checkpoints as EU Sovereign Model Trains on Leonardo"
+    summary:
+      - "Dec 3 drop of intermediate checkpoints for Prelude 9B on Hugging Face — ~9.1B dense base model, Apache 2.0."
+      - "Target training mix: 10T tokens, ~80% English/code/math, ~20% multilingual across EU languages."
+      - "Running on Italy's Leonardo supercomputer at CINECA; the team publishes a live progress tracker rather than waiting for a final release."
+      - "Community fine-tunes already derivative, including a 256K-context SFT build from Prelude checkpoints."
+    url: "https://huggingface.co/openeurollm/prelude"
+    source: "huggingface.co"
+    tag: "open-source"
+    significance: 2
