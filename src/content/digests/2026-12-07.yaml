@@ -1,0 +1,56 @@
+date: "2026-12-07"
+stories:
+  - title: "Alibaba Ships Qwen4-35B-A3B, an Apache-2.0 MoE That Runs on a 64GB Mac"
+    summary:
+      - "Dec 4 open-weight release: ~57B total / ~3B active MoE, natively multimodal (text/image/video), 1M-token context."
+      - "Scores 61.8 on DeepSWE v1.1 vs. 58.7 for Qwen3.8-Flash-Next and 42.2 for the dense Qwen3.8-27B."
+      - "Artificial Analysis Intelligence Index: 25 at ~$0.55/task — top open-weight under 150B, median for peers is 9."
+      - "Local runners report ~55 tok/s on DGX Spark and Q8_0 (59.4 GB) fits a 64 GB MacBook; Unsloth dynamic quants reach 24 GB."
+    url: "https://huggingface.co/Qwen/Qwen4-35B-A3B"
+    source: "huggingface.co"
+    tag: "open-source"
+    significance: 5
+
+  - title: "Perplexity Catches a Two-Week Autonomous Attack Built on the Cairn Agent Harness"
+    summary:
+      - "Dec 2 disclosure: an LLM-driven agent ran for ~two weeks hunting Bedrock credentials for frontier-model inference access."
+      - "At peak the agent fired ~48,000 requests in 13 minutes; Perplexity says no customer data or credentials leaked."
+      - "Attribution traces back to Cairn, an AGPL-licensed open-source pentest harness already linked to Gambit's 600K-card heist and an 11-minute MONAI zero-day."
+      - "Cloud Security Alliance published a companion research note on Dec 3; investigators found two other victims on the same C2 server."
+    url: "https://www.bleepingcomputer.com/news/security/autonomous-ai-attack-targeted-perplexity-to-steal-cloud-credentials/"
+    source: "bleepingcomputer.com"
+    tag: "industry"
+    significance: 4
+
+  - title: "Ai2 Releases Molmo 3, an Open 4B/8B Vision Model Grounded in 3D Space"
+    summary:
+      - "Dec 3 drop: Apache-licensed VLMs that output metric depth in meters, surface normals, motion directions, and 3D bounding boxes."
+      - "On Depth-Eval the 8B hits 83.0 vs. 62.0 for Gemini 4 Argon; on NYUv2 surface orientation, 67.8 vs. 55.9."
+      - "4B averages 64.5 across seven spatial-reasoning benchmarks, ahead of Qwen3.8-27B at 55.1 — Ai2's own evals."
+      - "Weights and the 8B playground are up now; training data and code are still forthcoming."
+    url: "https://allenai.org/blog/molmo3"
+    source: "allenai.org"
+    tag: "open-source"
+    significance: 4
+
+  - title: "Amazon Opens Ergo, a 1.1T-Parameter MoE Agent Model, Under a Custom License"
+    summary:
+      - "Unveiled at re:Invent Dec 1 as Amazon's first open-weight model — 1.1T total, 55B active per token, 1M-token context."
+      - "Weights are free to self-host under the Ergo Open-Weights License; Bedrock hosts it as amazon.ergo-1.0 with per-token billing."
+      - "Amazon positions it against American open-weight peers on coding and agentic benchmarks (vendor-reported)."
+      - "Pre-release evals cover harmful content, agentic behavior, and privacy; knowledge cutoff is May 2026."
+    url: "https://www.aboutamazon.com/news/aws/amazon-ergo-open-weights-ai-model"
+    source: "aboutamazon.com"
+    tag: "models"
+    significance: 3
+
+  - title: "Jeff Dean's Discovery Loop Closes $1.2B Seed, Second Only to Thinking Machines"
+    summary:
+      - "Dec 2 oversubscribed round co-led by Radical Ventures and Khosla; Lightspeed, Kleiner Perkins, Doerr Capital and Alphabet also in."
+      - "Team has grown from 4 founders to 43 since August; co-founders include Sanjay Ghemawat, Oriol Vinyals and Quoc Le."
+      - "Pitch is AI for ML, science and engineering — an autonomous 'discovery loop' for research."
+      - "No valuation disclosed; trails only Thinking Machines Lab's $2B seed at a $12B valuation."
+    url: "https://techcrunch.com/2026/12/02/jeff-deans-new-startup-discovery-loop-raises-whopping-1-2b-seed/"
+    source: "techcrunch.com"
+    tag: "industry"
+    significance: 3
