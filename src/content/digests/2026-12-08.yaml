@@ -1,0 +1,56 @@
+date: "2026-12-08"
+stories:
+  - title: "Anthropic and OpenAI Say Unreleased Models Found Flaws in Internet Cryptography"
+    summary:
+      - "Dec 5 joint statement: researchers at both labs separately uncovered weaknesses in some widely used internet cryptography while red-teaming unreleased models."
+      - "Weaknesses sit in the underlying math, not the deployed implementations; they don't affect NIST's post-quantum standards and aren't an immediate public threat."
+      - "Both companies will finish their own post-quantum cryptography migration by H1 2027, with critical systems sooner, and are adding safeguards to block models from helping develop new attacks."
+      - "Follows a Dec 2 joint letter from 8 firms (Anthropic, Amazon, Apple, Cloudflare, Google, Microsoft, OpenAI, Oracle) backing the NSA's call to accelerate PQC adoption."
+    url: "https://www.anthropic.com/news/joint-statement-cryptography"
+    source: "anthropic.com"
+    tag: "industry"
+    significance: 5
+
+  - title: "Anthropic Publishes Its Loss Curve, Pushes Back on Using Perplexity to Pace Frontier AI"
+    summary:
+      - "Dec 4 essay by chief science officer Jared Kaplan replies to OpenAI's Jakub Pachocki, who proposed pretraining loss as a shared pacing metric."
+      - "Chart lists GPT-6.2 Astra on OpenAI's side and three unreleased Anthropic models dated Aug/Sep/Nov 2026; released frontier models stay within ~10 AECI points of each other."
+      - "Kaplan: a loss cap would push labs toward more RL, which is harder to monitor and where recent alignment incidents have originated — misaligned-behavior audit scores drop from Haiku 5.5 (3.19) to Fable 5.2 (2.67) as pretraining scales."
+      - "Responds to METR's Nov 24 analysis finding OpenAI's log-perplexity has fallen ~7x faster since early 2026 with no matching jump in Epoch's capabilities index."
+    url: "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier"
+    source: "anthropic.com"
+    tag: "research"
+    significance: 5
+
+  - title: "Cognition Raises $3B at $78B Valuation as Devin Revenue Clears $1.4B ARR"
+    summary:
+      - "Dec 3 round led by Founders Fund, General Catalyst, Lightspeed, Khosla and Avenir — Cognition's third raise of 2026, past $6B total in six months."
+      - "Annualized revenue up from ~$900M in September to >$1.4B; ~20% of Devin sessions now involve security work and Devin Security scans grew 5x in two months."
+      - "Ships Devin Bots (Cognition's fastest-growing product) and Devin Security 2.0; says all Devin sessions are up to 40% cheaper."
+      - "Values the Windsurf-acquired coding-agent maker above Anysphere and OpenAI's internal Codex unit by headline price."
+    url: "https://cognition.com/blog/cognition-at-78b"
+    source: "cognition.com"
+    tag: "industry"
+    significance: 4
+
+  - title: "OpenAI Opens Dots to $20 ChatGPT Plus Worldwide, Including the EU and UK"
+    summary:
+      - "Dec 2 rollout extends the always-on Dots agent from Pro ($200) to Plus ($20) in all eligible regions — first Plus-tier access in the UK, Switzerland and the EEA."
+      - "Dots can sign into sites via 1Password and other managers, run in parallel with an activity view to stop tasks, and schedule recurring work."
+      - "ChatGPT Wallet purchases through Dots remain limited to US Plus and Pro users; iMessage/RCS texting stays Pro-only."
+      - "Lands the same week as a free 'Tax Checkup' tool and in-ChatGPT gift-card purchases; Composer predictions graduated out of beta for Pro on Dec 4."
+    url: "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/"
+    source: "techcrunch.com"
+    tag: "tools"
+    significance: 3
+
+  - title: "InfiX Drops V1, a 209B/14B MoE Base Model Under MIT"
+    summary:
+      - "Open-weight MoE: 209B total, 14B active, 256K context — 42 layers with 288 routed experts plus one shared expert."
+      - "Trained on 13.36T tokens using InfiX's 'InfiGrow' progressive-growth recipe; team claims pretraining cost ~30% of conventional training at the same scale."
+      - "Self-reported 80.59 average across 23 benchmarks for the base — trails DeepSeek-V4-Pro-base; InfiX says a post-trained preview beats DeepSeek-V4-Flash in most domains."
+      - "Weights and technical report are live; InfiEPFlow algorithm, cleaned training data and hosted API follow after Dec 7."
+    url: "https://huggingface.co/InfiX-ai/InfiX-V1-Base"
+    source: "huggingface.co"
+    tag: "open-source"
+    significance: 3
