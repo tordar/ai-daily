@@ -1,0 +1,56 @@
+date: "2026-12-09"
+stories:
+  - title: "Cohere Opens Transcribe 2 and a 450M Nano, Tops the Open-ASR Leaderboard"
+    summary:
+      - "Dec 7 release on Hugging Face: a 2B Transcribe 2 and a 450M Transcribe 2 Nano, both Apache 2.0, covering 14 languages."
+      - "Transcribe 2 hits 4.39% average WER across seven public English datasets vs. 6.26% for the March 2026 model; Nano lands at 5.22%."
+      - "Adds word-level timestamps and automatic language detection; speaker attribution and native streaming still out of scope."
+      - "Cohere claims #1 among open-weight models and says it beats ElevenLabs Scribe v3 on its English and multilingual benchmarks."
+    url: "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/"
+    source: "techcrunch.com"
+    tag: "open-source"
+    significance: 4
+
+  - title: "Nvidia, OpenAI, Microsoft, and Notion Launch an Interoperable-Context Consortium for Agents"
+    summary:
+      - "Dec 7 Bloomberg scoop: the four companies form a group to standardize how AI agents share data, memory, skills and context across platforms."
+      - "Notion CEO Ivan Zhao frames it around users owning their agent context; the published letter is open to new members."
+      - "Follows OpenAI's August shared agent-plugins pact with four rivals and Sierra's October Personal Agent Protocol — the third interop push in four months."
+      - "Lands the same week Nvidia expanded its ServiceNow autonomous-agent deal at GTC Washington."
+    url: "https://thenextweb.com/news/ai-agent-data-consortium-nvidia-openai-microsoft-notion-bloomberg"
+    source: "thenextweb.com"
+    tag: "industry"
+    significance: 4
+
+  - title: "Google's Antigravity Hits 5M Weekly Users, Resets Gemini Quotas"
+    summary:
+      - "Dec 5 X post from lead Varun Mohan: 5M weekly active users, up from 2.4M in July and 1.5M in February."
+      - "Google flipped a Gemini quota reset for every user as a milestone perk — not a permanent cap change."
+      - "Sundar Pichai separately said Gemini DAU is up 60%+ since the Gemini 4 Neon launch."
+      - "Developers still flag Pro/Ultra limits (reset every 5 hours) as burn-through on intensive coding sessions; Google hasn't defined its 'weekly active' count."
+    url: "https://9to5google.com/2026/12/05/google-antigravity-5-million-users/"
+    source: "9to5google.com"
+    tag: "tools"
+    significance: 3
+
+  - title: "Cursor Rebrand Finishes: @Build Replaces @Cursor in Slack, GitHub, Linear, and Jira"
+    summary:
+      - "From Dec 7, teams that tag the coding agent in Slack, GitHub, Linear and Jira switch to @Build; CLI and API automations keep working as-is."
+      - "Caps the Nov 30 rebrand that folded the Cursor desktop app, Cursor CLI and Grok Build TUI under one brand after SpaceX's August acquisition."
+      - "OpenAI models stay available inside Grok Build under a Dec 2 OpenAI–xAI agreement, after archived docs briefly dropped OpenAI from the provider list."
+      - "Introductory pricing stays at $99/mo; some outlets flag a planned move toward ~$300/mo for the full agent stack."
+    url: "https://thenewstack.io/spacex-cursor-grok-build/"
+    source: "thenewstack.io"
+    tag: "tools"
+    significance: 3
+
+  - title: "Nothing Ships Ear (note), AI Earbuds With a Transcribing Recording Case"
+    summary:
+      - "Dec 8 launch of Nothing's first AI-native device — wireless earbuds whose case records, transcribes and summarizes conversations."
+      - "Feeds into an Essential companion app on Android, iOS and desktop; supports multiple AI agents including Nothing's own voice system."
+      - "Pricing and subscription tiers still unconfirmed at launch; positioned as the successor to Essential Spaces."
+      - "Carl Pei's bet is that an AI gadget wins if it earns a spot next to the phone, not instead of it — the explicit anti-Humane pitch."
+    url: "https://www.techrepublic.com/article/news-nothing-ai-device-december-2026-launch/"
+    source: "techrepublic.com"
+    tag: "tools"
+    significance: 2
