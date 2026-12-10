@@ -1,0 +1,56 @@
+date: "2026-12-10"
+stories:
+  - title: "Alibaba Ships HappyWan on Fal — 45-Second AI Video With Sound in One Pass"
+    summary:
+      - "Dec 7 launch via Fal and Alibaba Model Studio: HappyWan (reported as Wan 4.0 in some trackers) generates up to 45 seconds of video with dialogue, music and sound effects in a single run, up from Wan 3.0's 30s cap."
+      - "Accepts text, image and up to 70 multimodal reference inputs; five endpoints exposed in Fal's browser playground, Fal Agent and Python/JS APIs."
+      - "Standard tier runs $0.05/s (480p), $0.10/s (720p), $0.20/s (1080p); HappyWan Prime is $0.28/s at 1080p — Fal is discounting 50% through Dec 14 UTC."
+      - "No weights, code or technical report published — Alibaba's HappyWan GitHub repo is a README-only shell, a sharp break from the open-weight Wan 2.1/2.2 releases."
+    url: "https://thenextweb.com/news/alibaba-happywan-wan-4-45-second-ai-video-fal"
+    source: "thenextweb.com"
+    tag: "models"
+    significance: 4
+
+  - title: "Meta Opens Muse Personal AI Agent to the EU"
+    summary:
+      - "Dec 7 rollout: Muse — Meta's always-on agent that places calls, writes emails, and manages reservations — is live for users 18+ on iOS, Android and muse.ai in the EU."
+      - "Follows the US (Sept) and UK (Nov 24) launches; the EU post names no local connector partners, a notable gap versus the 15-partner UK lineup."
+      - "Meta Charm keychain hardware stays US-only for now; EU coverage is phone/web plus Ray-Ban glasses 'in the months ahead.'"
+      - "Lands days after EU Commission talks with Meta over Muse data practices — Meta says the agent asks explicit confirmation before sending mail or making purchases."
+    url: "https://about.fb.com/news/2026/12/meet-muse-your-personal-ai-agent-now-in-the-eu/"
+    source: "about.fb.com"
+    tag: "tools"
+    significance: 4
+
+  - title: "DeepMind Bolts a Dataset Curator and Citation Checker Onto Antigravity Research"
+    summary:
+      - "Dec 1 release in Antigravity's Scientific Literature plugin: Dataset Curator pulls tables, figures and supplement data out of PDFs and links every extracted cell back to a highlighted bounding box in the source paper."
+      - "Citation Checker verifies whether references exist and support the claims that cite them — DeepMind reports 95.1% precision / 76.2% recall on attributed-claim verification across 1,036 papers."
+      - "Across the same 1,036-paper set, Gemini 4 Carbon averages 0.65 F1 on extraction — strong precision, weak recall means literature audits still miss problematic entries."
+      - "Shipping in the same Antigravity that hit 5M weekly users last week; targeted at the 'AI-generated citation slop' critique that has dogged Deep Research-style tools all year."
+    url: "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity"
+    source: "deepmind.google"
+    tag: "tools"
+    significance: 3
+
+  - title: "ARC Prize 2026 Hands Out ARC-AGI-2 at 91.25% — ARC-AGI-3 Grand Prize Still Unclaimed"
+    summary:
+      - "Dec 4 results post: solo competitor Yi-Chia Chen ('Fields Model') won the ARC-AGI-2 grand prize with 91.25% on the private evaluation set, collecting $427,500."
+      - "Four teams cleared the 85% ARC-AGI-2 bar — Fields Model, Tufa Labs, 'I have an overfitting problem,' and okiek — up from a single 24.03% top score in 2024."
+      - "ARC-AGI-3 proved stubborn: Tufa Labs topped the leaderboard at 72.56%, below the 85% grand-prize threshold — the $700K pot rolls to 2027."
+      - "Frontier LLMs still score under 1% on ARC-AGI-3 when hand-tested; the gap between tuned program-synthesis systems and chat models stayed wide all year."
+    url: "https://arcprize.org/competitions/2026"
+    source: "arcprize.org"
+    tag: "research"
+    significance: 3
+
+  - title: "Grok 4.8 Teased for Dec 9, Still No General Release — Developer Docs List 4.7 as Flagship"
+    summary:
+      - "xAI's new Grok 4.8 teaser image surfaced Nov 29 with a faint '9' in the corner; Dec 9 came and went with no launch post on x.ai/news."
+      - "Musk's last public word (Nov 17): soft rollout to some Bot users, 'another week or two of polish' before general release."
+      - "Developer release notes still list Grok 4.7 as the newest text model; no grok-4.8 ID, price or context window has been published."
+      - "Secondary leaks claim a 2.5T-parameter MoE on a new C++ training stack — treat as unverified until xAI posts the model card."
+    url: "https://testingcatalog.com/grok-4-8-teaser-hints-at-december-9-release-date"
+    source: "testingcatalog.com"
+    tag: "models"
+    significance: 2
