@@ -1,0 +1,67 @@
+date: "2026-12-11"
+stories:
+  - title: "Google Opens Gemini Agent to Claude 5.5, OpenAI Models Due Next Week"
+    summary:
+      - "Dec 9 Axios scoop: Google's Gemini Enterprise agent rolls out globally and administrators can now route jobs to Anthropic Claude Opus 5.5 and Sonnet 5.5, with OpenAI models entering preview the week of Dec 14."
+      - "The agent auto-selects a model per task — Google would then be the only hyperscaler offering the three leading closed-source frontier labs under one control plane."
+      - "Google also moved Personal Minis — task-specific sub-agents for recurring jobs like customer briefings or expense monitoring — into private preview the same day."
+      - "No public pricing for the agent or Minis; enterprise-only rollout to start."
+    url: "https://cryptobriefing.com/google-gemini-agent-openai-anthropic-models/"
+    source: "cryptobriefing.com"
+    tag: "tools"
+    significance: 5
+
+  - title: "Alibaba Open-Weights Qwen4-35B-A3B, a 3B-Active MoE With a 1M-Token Window"
+    summary:
+      - "Dec 4 release on Hugging Face and ModelScope under Apache 2.0: 35B total, ~3B active per token, 256 experts (9 routed), 1,048,576-token native context, text + image + video in."
+      - "Alibaba's card reports 61.8 on DeepSWE v1.1 agentic coding vs. 58.7 for Qwen3.8-Flash-Next; Artificial Analysis Intelligence Index score of 25 at $0.55 per task."
+      - "Runs on a 64 GB MacBook with the right quant; the closed Qwen4-Max flagship stays API-only."
+      - "HN launch thread: 945 points, 226 comments; day-one support from popular inference engines."
+    url: "https://news.ycombinator.com/item?id=50755448"
+    source: "news.ycombinator.com"
+    tag: "open-source"
+    significance: 4
+
+  - title: "MiniMax Ships 2.74T M4 Built for Huawei Ascend, Shares Jump 19%"
+    summary:
+      - "Dec 3 launch: M4 is a multimodal MoE with 2.74T total / 66B active per token and a 1M-token context, designed to serve on Huawei Ascend 950DT and T-Head Zhenwu M890 instead of Nvidia."
+      - "MiniMax claims 1,589 tokens/sec/chip on Ascend 950DT and 3x throughput vs. a GB300 baseline — vendor-run and across different models, so independent verification is still pending."
+      - "Lands two weeks after the BIS Nov 16 interim rule tightened remote-access and offshore-datacenter licensing for Nvidia chips serving Chinese firms."
+      - "Open weights 'within weeks'; MiniMax's Hong Kong shares closed up 19% on the announcement."
+    url: "https://venturebeat.com/technology/minimax-m4-is-here-a-new-frontier-model-optimized-for-non-nvidia-chips-with-open-weights-to-come"
+    source: "venturebeat.com"
+    tag: "models"
+    significance: 4
+
+  - title: "Exa Lands $500M Series D at $7B for Agent Search, 3.2x Its May Price"
+    summary:
+      - "Dec 9 Fortune scoop: Menlo Ventures leads the Series D, with TCV, Tiger Global, Evantic and Sapphire following; Exa was $2.2B in May 2026 and $700M in September 2025."
+      - "The pitch is search built for AI agents rather than humans — Exa says 7,000+ customers use its API to ground retrieval for LLM apps; no public revenue figure."
+      - "Round closes a week after Nvidia/OpenAI/Microsoft/Notion unveiled the agent-context consortium — infrastructure for agents is getting funded ahead of agents themselves."
+      - "Exa plans to move 'beyond web search' into agent-native retrieval primitives; product roadmap not detailed."
+    url: "https://fortune.com/2026/12/09/exclusive-exa-search-engine-built-for-ai-agents-raises-500-million-series-d/"
+    source: "fortune.com"
+    tag: "industry"
+    significance: 3
+
+  - title: "Canva Replaces a Dozen AI Agents With One: Cora Ships at 95% Lower Serving Cost"
+    summary:
+      - "Dec 8 launch: Cora is a single conversational agent that handles decks, websites and social posts end-to-end, replacing the 12+ specialized agents that shipped in Canva AI 2.0."
+      - "Canva claims Cora runs at up to 95% lower cost than the April AI 2.0 stack, 69% faster and 46% cheaper per edit; outputs stay fully editable in the Canva canvas."
+      - "Follows Canva pausing its 'biggest launch ever' earlier this year after AI 2.0's serving costs blew past plan — a rare, candid rebuild-from-scratch admission."
+      - "Phased rollout to free, paid and enterprise tiers 'over coming weeks'; no model stack details published."
+    url: "https://siliconangle.com/2026/12/08/canva-unveils-cora-rebuilding-its-agentic-ai-platform-from-the-ground-up/"
+    source: "siliconangle.com"
+    tag: "tools"
+    significance: 3
+
+  - title: "Fake Claude Code Skills Dropped Infostealers From 487 GitHub Repos"
+    summary:
+      - "AIR analysis: 487 public repos pushing counterfeit Claude Code skills that install MopsStealer on Windows via DLL side-loading through a renamed-but-signed Notepad++ updater."
+      - "Of the 487, 413 are forks of malicious AI skills, 51 are tied to a fake GTA VI PC port, and 20 are from a compromised legitimate developer; the malware auto-adds Defender exclusions."
+      - "At least one bad variant was still listed on the skills.sh directory with a 'PASS' scanner result as of Nov 29 — AI skill marketplaces lack supply-chain review maturity."
+      - "AIR mitigation: check ~/.claude/skills and ~/.claude/plugins for an executable next to gup.xml and libcurl.dll, and only install from the original author."
+    url: "https://wccftech.com/fake-claude-code-plugins-are-stealing-passwords-from-windows-pcs-with-nearly-500-github-repositories-infected-and-even-security-scanners-fooled/"
+    source: "wccftech.com"
+    tag: "community"
+    significance: 3
