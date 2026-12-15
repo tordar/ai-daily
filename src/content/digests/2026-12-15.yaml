@@ -1,0 +1,67 @@
+date: "2026-12-15"
+stories:
+  - title: "Cloudflare Signs $8.6B Seven-Year CPU Compute Deal With an Unnamed AI Lab"
+    summary:
+      - "Dec 14 8-K: $7.9B contract for CPU compute infrastructure plus a $750M+ pool-of-funds for cloud services, both with a 'leading U.S.-based AI company' not named in the filing."
+      - "Largest contract in Cloudflare's history by annual value — roughly $1.23B/year over seven years vs. the $42.5M/year record disclosed on the Q4 2025 call."
+      - "Pitch is that CPUs on Workers handle the high-volume orchestration around AI workloads; Matthew Prince says agents will outnumber humans online 1,000-to-1 within five years."
+      - "Followed Cloudflare's April Agent Cloud launch with OpenAI (GPT-5.4 across Workers) and May's sandbox integration with Claude Managed Agents — customer is widely speculated but unconfirmed."
+    url: "https://www.sec.gov/Archives/edgar/data/0001477333/000147733326000063/net8k12142026exhibit991.htm"
+    source: "sec.gov"
+    tag: "industry"
+    significance: 5
+
+  - title: "Anthropic's First 303M-Share Lock-Up Expires Today; Nasdaq-100 Entry Dec 21"
+    summary:
+      - "First staggered unlock of the post-IPO lock-up hits today — up to 303M shares, roughly $26B at Friday's close, freed from select pre-IPO holders."
+      - "Four more tranches between December and February will more than double the float; a ~1.7B-share step waits on the first annual report as a public company."
+      - "Nasdaq confirmed Dec 3 that ANT joins the Nasdaq-100 before the open on Dec 21 under Fast Entry rules, forcing passive-fund buying into the first unlock window."
+      - "Stock was 51.8% above the $83 IPO price as of Dec 4; SpaceX's first unlock absorbed cleanly but later ones didn't."
+    url: "https://cryptobriefing.com/anthropic-lock-up-expiration-december-15/"
+    source: "cryptobriefing.com"
+    tag: "industry"
+    significance: 4
+
+  - title: "ChatGPT Chat and Work Merge Into One Usage Meter — Codex Shares the Pool"
+    summary:
+      - "December rollout extends the Nov 24 Pro-only merge to Plus and Business: Chat, Work and Codex now draw from a single allowance shown in Settings → Usage."
+      - "Instant chat stays unlimited for Pro; OpenAI says most users won't hit caps sooner, but the heaviest Codex users will see their chat budget tighten."
+      - "Follows Anthropic's own Chat/Work-equivalent merge about 47 days earlier — Claude's shared quota set the template."
+      - "Settings page now shows a single reset timer across all three surfaces; no API-pricing change."
+    url: "https://techcrunch.com/?p=3192524"
+    source: "techcrunch.com"
+    tag: "tools"
+    significance: 4
+
+  - title: "CoreWeave Prices $4.3B Loan Backed by Nvidia GPUs on Its Meta Contract"
+    summary:
+      - "Six-year delayed-draw term loan priced at SOFR+325bps, secured by the Nvidia GPUs serving CoreWeave's Meta deal; book hit $8B+ in orders and the deadline was pulled forward."
+      - "Proceeds escrowed to fund the Nvidia buildout in a Dalton, Georgia data center; expected to price investment grade."
+      - "Part of a $9.5B+ December financing package CoreWeave disclosed Dec 7 — a separate $3.1B Nvidia-backed loan reportedly stalled."
+      - "First Meta-collateralized AI compute loan to clear at an IG spread — a template other neoclouds will likely follow."
+    url: "https://news.bgov.com/mergers-and-acquisitions/coreweave-kicks-off-sale-of-4-3-billion-chip-loan-tied-to-meta"
+    source: "news.bgov.com"
+    tag: "industry"
+    significance: 3
+
+  - title: "DeepSeek Open-Sources DeepInfer, Hits 138 tok/s/stream on Huawei Ascend 950DT"
+    summary:
+      - "Dec 1 disclosure: DeepInfer, the inference engine behind V4.1-Flash, is now MIT-licensed; sample kernels reportedly reach 98.5% of Ascend 950DT hardware peak."
+      - "Two-hour production snapshot: 277ms median TTFT, ~138 tokens/sec per stream on an Ascend 950DT-PC16 UBL128 rig."
+      - "DeepSeek's own revenue-per-accelerator math still favors Nvidia SM100 ($47.50 vs $17.60/hr off-peak) — the pitch is sovereignty and supply, not per-chip economics."
+      - "SemiAnalysis: DeepSeek is likely to run primarily on Huawei by 2027–2028, a direct test of whether non-Nvidia training can keep up with frontier releases."
+    url: "https://rits.shanghai.nyu.edu/ai/deepseek-drives-ascend-950-kernels-to-98-5-of-hardware-peak/"
+    source: "rits.shanghai.nyu.edu"
+    tag: "open-source"
+    significance: 3
+
+  - title: "Microsoft Copilot Autopilot Starts Reaching Tenants After Ignite GA"
+    summary:
+      - "Autopilot — persistent per-user autonomous agent with its own Entra Agent ID — is rolling into tenants after the Nov 17 Ignite GA, with @-mention in Teams/Outlook."
+      - "Home (merged Chat + Cowork) and Office in Copilot are GA; Code is slated to follow within weeks, and Copilot Managed Runtime for hosting apps is GA."
+      - "Auto routing picks between OpenAI and Anthropic models per task; admins can lock the choice by policy, Pro users can override manually."
+      - "Enterprise 'Today' command center (email, calendar, Teams, tasks) remains private preview in the Copilot app and Outlook."
+    url: "https://microsoft.com/en-us/microsoft-365/blog/2025/11/18/microsoft-ignite-2025-copilot-and-agents-built-to-power-the-frontier-firm"
+    source: "microsoft.com"
+    tag: "tools"
+    significance: 3
