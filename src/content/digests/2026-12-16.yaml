@@ -1,0 +1,67 @@
+date: "2026-12-16"
+stories:
+  - title: "OpenAI Ships Skydive — Real-Time Mac Control for ChatGPT, Up to 26x Faster"
+    summary:
+      - "Dec 14 release from Ari Weinstein's Frontier Interfaces team (ex-Sky founders): ChatGPT watches a live macOS screen feed and acts by voice or text in real time."
+      - "OpenAI says standard mode clicks 17x faster than its earlier computer use, fastest mode 26x — roughly 2 minutes per task vs. 11 minutes on GPT-6.1 Terra at similar accuracy."
+      - "ChatGPT desktop for macOS only; Pro users outside EEA/UK/Switzerland and Business Premium everywhere; Windows later."
+      - "Pauses for review before sending messages or deleting files; no screen video/audio stored for training, but transcripts kept if safety checks fire."
+    url: "https://www.macrumors.com/2026/12/14/openai-skydive-real-time-mac-control/"
+    source: "macrumors.com"
+    tag: "tools"
+    significance: 5
+
+  - title: "Salesforce in Claude Goes GA After Three-Month Beta — 14,000 Sellers Using It"
+    summary:
+      - "Dec 15 GA on Team and Enterprise plans; Sept 15 beta ends with GitLab, Siemens, and Legora as named production deployments."
+      - "37 prebuilt skills (daily brief, deal review, call prep, post-meeting updates) plus Salesforce and Slack connectors; the Salesforce MCP is live in the marketplace."
+      - "Admins request access via AgentExchange and connect once per org; permission-gated writes ask the seller before any CRM change."
+      - "Internal usage doubled from ~7,000 sellers at the August 26 Claudeforce announcement to 14,000 at GA."
+    url: "https://claude.com/blog/salesforce-in-claude"
+    source: "claude.com"
+    tag: "tools"
+    significance: 4
+
+  - title: "Anthropic Tests 'Auto' Model Router for Claude Enterprise in Private Beta"
+    summary:
+      - "Server-side router reads the first user message and picks Opus 5.5, Sonnet 5.5, or Haiku 5.5 per chat; falls back to the user's default when confidence is low."
+      - "Scoped to unified Claude only — not Cowork, chat products, or Claude Code — and billed at the chosen model's normal rate, no router surcharge."
+      - "Routing config dated Nov 17 and subject to change; the model set is Anthropic-controlled, with admin toggles but no custom mix per tenant."
+      - "Expanded Dec 14 as 'Model router for Claude Enterprise' on the product announcements page; still a selected-orgs private beta."
+    url: "https://testingcatalog.com/anthropic-tests-auto-router-for-claude-enterprise-in-private-beta"
+    source: "testingcatalog.com"
+    tag: "models"
+    significance: 3
+
+  - title: "Alpöge Says Claude Helped Prove abc and Vojta — HN Scrutinizes the 41 Lean Files"
+    summary:
+      - "Anthropic mathematician Levent Alpöge posted claimed Claude-assisted proofs of the abc and Vojta conjectures; HN discussion hit 90 points, 64 comments on Dec 15."
+      - "Public Lean archive is 41 files, 7,424 lines of theorem statements — the headline conjectures are still `sorry` placeholders pending formalization."
+      - "A separate Alpöge/Claude Riemann-adjacent result landed Nov 20 as 175,187 files (~17M lines) that passed Lean/Mathlib checks but isn't human-readable yet."
+      - "Follows Anthropic's September end-to-end machine-checked FLT proof — the community's live test of how much of a human proof Lean + Claude can actually close."
+    url: "https://news.ycombinator.com/item?id=50899093"
+    source: "news.ycombinator.com"
+    tag: "research"
+    significance: 3
+
+  - title: "UK CMA Signals Interim Order Forcing Meta to Open WhatsApp to Rival AI Agents"
+    summary:
+      - "Dec 9 investigation launched; the CMA has now told Meta it is 'minded to' impose interim measures while the probe runs — a first in an AI-agent case."
+      - "Trigger: Meta's own Muse assistant is surfaced inside WhatsApp while third-party agents are restricted since Oct 2025 terms changes; Muse hit EU Dec 7 and UK late Nov."
+      - "Mirrors the EU order Meta accepted in June to restore pre-Oct 2025 terms for third-party assistants on WhatsApp."
+      - "Meta can make representations before any interim order lands; a final ruling is months out but the signal reprices access risk for every agent vendor on messaging rails."
+    url: "https://news.bloomberglaw.com/antitrust/meta-investigated-over-curbs-on-ai-rivals-whatsapp-access"
+    source: "news.bloomberglaw.com"
+    tag: "industry"
+    significance: 3
+
+  - title: "OXIL Cold-Resumes a 1M-Token LLM Context in 24s on a 64GB M1 Max"
+    summary:
+      - "Rust/C++20/Metal inference engine (MIT): 986,400 live tokens in 43.2 GB RAM with 5/5 needle recall, 24.08s cold SSD resume, 3.29s warm on a 500K-token slice."
+      - "v0.1.1 clocks 86–102.6 tok/s warm and 65.3 tok/s cold decode on the same 2021 M1 Max 64GB rig, using a hot-RAM/cold-SSD paged KV cache."
+      - "Benchmarks are self-reported; no third-party reproduction yet, and the oMLX reviewer who runs similar KV paging tested only 1.5K-token prompts."
+      - "Surfaced on HN at 30 points — small score but an outsized signal for agent builders chasing persistent long-context on laptop hardware."
+    url: "https://github.com/zach0028/oxil"
+    source: "github.com"
+    tag: "open-source"
+    significance: 3
