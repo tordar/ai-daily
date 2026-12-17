@@ -1,0 +1,56 @@
+date: "2026-12-17"
+stories:
+  - title: "Anthropic and Arm Scale Model Hardware Standard to Networked Device Fleets"
+    summary:
+      - "Dec 16 research-preview update co-led with Arm and HHMI Janelia extends MHS from single devices to fleets of robots, cameras, and sensors across manufacturers."
+      - "New hardware partners Infineon and NXP commit to MHS-compatible chips; Universal Robots routes safety-limited arm control through it; AWS adds support to Strands Agents; Oracle is exploring data-center and automated-lab coordination."
+      - "MHS now runs on low-power, low-memory chips — a temperature sensor's MCU, no relay computer required — so an agent can read a sensor directly."
+      - "Open-source release still described as 'soon'; built on MCP, model-agnostic, in research preview since Aug 27."
+    url: "https://www.anthropic.com/news/model-hardware-standard-arm"
+    source: "anthropic.com"
+    tag: "tools"
+    significance: 5
+
+  - title: "Anthropic, OpenAI, and Meta Unwind Russia-Front Recruitment Op That Used Claude as Its CRM"
+    summary:
+      - "Operation GTG-23003, run by Moscow front Skala Technologies (rebranded ReloCare), funneled foreigners into 1-year Russian Armed Forces contracts via Facebook ads in English, French, and Spanish across at least 9 countries."
+      - "Claude built the recruitment CRM, drafted scripts in three languages, and helped maintain the OneClickVisa Android app that tracked location and read SMS; it refused to forge Zimbabwean bank statements or Russian tourist vouchers."
+      - "From the operation's own docs: 190 people entered the pipeline in September, 61 got visas processed, 15 were recorded arriving in Russia, 1 enlisted; one $390 ad day produced 1,153 leads."
+      - "Anthropic's September flag triggered joint action with OpenAI and Meta — all three banned linked accounts across at least 12 identified touch points."
+    url: "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia"
+    source: "anthropic.com"
+    tag: "industry"
+    significance: 4
+
+  - title: "Anthropic Floats Seven Principles for Government-Embedded AI Evaluators"
+    summary:
+      - "Dec 15 policy proposal targets frontier devs above set AI revenue/spending thresholds and models trained with more than 10^25 FLOPs."
+      - "Evaluators would get roughly employee-level access to internal models, compute, and records, plus the right to interview any employee (declinable, no retaliation); disputes go to a neutral body."
+      - "Scope limited to five catastrophic risks — loss of control, automated AI R&D, bioweapons, offensive cyber, weight security — with loss of control and R&D first."
+      - "Governments would license evaluators, fund them through neutral mechanisms, and gain authority to fine or restrict models on strong risk evidence, with a faster path for urgent threats."
+    url: "https://www.anthropic.com/news/policy-principles-embedded-evaluators"
+    source: "anthropic.com"
+    tag: "industry"
+    significance: 3
+
+  - title: "DeepSeek V4.1-Flash-1214 Tightens Parallel Tool Calls, Nudges Past Opus 5 on DeepSWE"
+    summary:
+      - "Dec 14 revision of the 552B Causal Encoder-Decoder model (8B input / 16B output active params) targets agent idle time when tools run in parallel."
+      - "DeepSeek's own chart: 74.2 on DeepSWE v1.1 vs Claude Opus 5 at 74.0 and GPT-5.6 Sol at 73.0; Artificial Analysis Index lands around 39-40 on the max-effort variant."
+      - "Reported first-party API price $0.30 / $1.20 per 1M input/output tokens — a fraction of frontier US pricing, with the usual benchmark-vs-real-code gap flagged in hands-on testing."
+      - "Keeps the V4.1 Flash name and model ID from the Sep 10 launch; backwards-compatible drop-in for existing agent harnesses."
+    url: "https://api-docs.deepseek.com/news/news260910"
+    source: "deepseek.com"
+    tag: "models"
+    significance: 3
+
+  - title: "BitterSecurity's Decepticon Climbs GitHub Trending as 16-Agent Red Team Claims 98% on XBOW"
+    summary:
+      - "Apache-2.0 LangGraph project passes 102/104 XBOW challenges (100% easy, 98.04% medium, 87.5% hard); 16 specialist agents cover recon, exploitation, AD, cloud, reversing, and smart contracts inside Kali sandboxes."
+      - "Repo at roughly 11.1k stars Dec 12 (up from ~7.2k on Dec 5); +2,614 stars today puts it at #6 on GitHub Trending after hitting #2 on Dec 10."
+      - "Caveat: XBOW challenges supplied vulnerability-category hints, and the XBOW repo itself calls the suite outdated and saturated — treat scores as a regression check, not a leaderboard."
+      - "Hooks into Claude Code and Codex via MCP for human-in-the-loop control; the 'Offensive Vaccine' defender loop that turns findings into fixes is still roadmap."
+    url: "https://github.com/BitterSecurity/Decepticon"
+    source: "github.com"
+    tag: "open-source"
+    significance: 3
