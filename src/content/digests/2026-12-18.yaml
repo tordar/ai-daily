@@ -1,0 +1,56 @@
+date: "2026-12-18"
+stories:
+  - title: "Anthropic Opens Claude Conjectures Biology Catalog with $100M Grant Program"
+    summary:
+      - "Dec 17 launch: molecular biology team ran Claude agents over roughly two months across public genomics data, producing tens of thousands of candidate discoveries that were curated to several hundred human-refined conjectures spanning bacteria, archaea, viruses, fungi, plants, and animals."
+      - "AI for Science grants pledge up to $100M total — $120,000 cash (incl. up to $20K indirect) plus $100,000 in Claude credits per accepted conjecture; one grant per conjecture, applications open now, review starts first week of January."
+      - "Also ships VIA-align open-source protein structure comparison tool, a public connector for Anthropic's mgdb protein/DNA database, and a technical paper with preliminary lab evidence for four of the conjectures."
+      - "Applicants must sit at an academic or nonprofit institution and hold Claude Enterprise or Team access; the guest investigators program (8–12 week residencies) also reopens alongside."
+    url: "https://www.anthropic.com/conjectures"
+    source: "anthropic.com"
+    tag: "research"
+    significance: 5
+
+  - title: "Claude Duet Leaves Research Preview, Auto-On for Team Plans Today"
+    summary:
+      - "Dec 10 GA removes the waitlist for Pro, Max, Ultra, and Team subscribers in 150+ countries (EEA, UK, Switzerland still excluded); apps ship for iOS, Android, Mac, and web."
+      - "Dec 17 is the Team-plan default-on date — owners who skip the setting have Duet turned on org-wide, and must separately allow Mac computer use before members can enable it."
+      - "Runs on Opus 5.5 by default; billed against the plan's existing usage limits with no extra charge, and Enterprise access stays in private beta via account teams."
+      - "Owners control whether Duet can see members' chats, projects, Claude Code sessions, and Cowork tasks before enabling access."
+    url: "https://www.testingcatalog.com/anthropic-takes-claude-duet-out-of-research-preview/"
+    source: "testingcatalog.com"
+    tag: "tools"
+    significance: 4
+
+  - title: "OpenAI Pushes Jony Ive AI Device to 2027, No Shipments Before February"
+    summary:
+      - "Dec 12 Fortune report confirms OpenAI will not unveil its first consumer hardware device in 2026; first look now planned for 2027."
+      - "VP Peter Welinder said in a Nov 27 court filing that OpenAI won't ship to customers before the end of February 2027, setting a hard floor for the Ive-designed device."
+      - "Reasons unconfirmed — same court filing (in the iyO trademark suit, not the Apple trade-secrets case) alleges one supplier stopped working with OpenAI for fear of losing Apple business."
+      - "No price, specs, product name or reveal date; the device will not be called 'io' after an earlier trademark clash."
+    url: "https://www.pymnts.com/artificial-intelligence-2/2026/openai-delays-first-consumer-device-to-2027/"
+    source: "pymnts.com"
+    tag: "industry"
+    significance: 3
+
+  - title: "Gemini Live Gets Parallel Tasks and After-Hang-Up Background Work"
+    summary:
+      - "Dec 14 rollout lets Gemini handle multiple requests in parallel and chime back with updates; tasks keep running after you end the voice session."
+      - "Works across Gmail, Calendar, Drive, Docs, Sheets, and the web; with Memory on, Gemini picks up where the last conversation left off and surfaces open items."
+      - "Free on Android and iOS in 70+ languages, but held back from the EEA, UK, Switzerland, and Nigeria; Google doesn't disclose which model powers the upgrade."
+      - "Explicit permission required before Gemini sends emails, edits shared docs, or changes calendar invites."
+    url: "https://blog.google/innovation-and-ai/products/gemini-app/productivity-features-gemini-live/"
+    source: "blog.google"
+    tag: "tools"
+    significance: 3
+
+  - title: "Google Shuts Down Jules Dec 31 — 13 Days for Devs to Migrate to Antigravity"
+    summary:
+      - "Oct 29 wind-down notice; Jules has been read-only since Nov 11, and full shutdown lands Dec 31 as Google consolidates agentic coding into Antigravity."
+      - "Export tool packages settings, env vars, scheduled tasks, repo configs, memories, and sessions as a local bundle — code/branches/PRs stay on GitHub and are not exported."
+      - "No feature-by-feature migration map; Google's own docs point users to a separate CLI coding agent such as Claude Code to replay exported workflows."
+      - "Antigravity is already at app version 2.40.0 (Dec 12) with a personal Gemini API key path for local billing; Google claimed 5M weekly users on Dec 5."
+    url: "https://www.techradar.com/pro/google-kills-off-jules-its-ai-coding-agent-which-promised-to-do-all-the-jobs-you-didnt-want-to"
+    source: "techradar.com"
+    tag: "tools"
+    significance: 3
