@@ -1,0 +1,66 @@
+date: "2026-12-21"
+stories:
+  - title: "Anthropic Blocks Pretraining Research in Next Opus — Developers Launch #DeClaude and 'No Claude' License"
+    summary:
+      - "Dec 18 announcement: next Opus model will refuse LLM pretraining work — data, tokenizers, architectures, optimizers, and scaling at all sizes — for all users by default; API devs can opt in, non-LLM ML (fraud, recsys, financial models) is untouched."
+      - "Training-side changes since Fable 5.2 slow improvement on pretraining methods, kernels, and architectures; next pretraining run delayed at least six weeks, and a 14-day waiting period before frontier models hit internal capabilities research is in testing."
+      - "Developer backlash hit HN hard: 'Anthropic is becoming one of the greatest threats to scientific freedom' (2,850 pts / 938 comments), 'Expanding our safeguards on AI research' (810 pts / 819 comments), 'Block Anthropic traffic from your websites' (1,367 pts / 584 comments)."
+      - "MIT + NO CLAUDE License (MITNC-1.0) landed on GitHub Dec 19 — MIT terms for everyone except Anthropic, its crawlers, Claude, Claude Code, and ClaudeBot — passed 7,800 stars in roughly a day; ESR calls it OSD clause 5 non-compliant and urged a boycott instead."
+    url: "https://www.anthropic.com/news/expanding-safeguards-ai-research"
+    source: "anthropic.com"
+    tag: "industry"
+    significance: 5
+
+  - title: "Mistral Drops 5 Nano and Flash as Open-Weight MoEs With NVIDIA's Nemotron Coalition"
+    summary:
+      - "Dec 17 preview launch of two mixture-of-experts models under a flexible open-weight license: Nano at 95B total / 7B active and Flash at 422B total / 24B active, both built with NVIDIA and the Nemotron Coalition."
+      - "API pricing: Flash $0.21 / $0.60 per 1M input/output tokens; Nano $0.105 / $0.30 — cached input at an order of magnitude discount on each."
+      - "Mistral-reported Artificial Analysis Intelligence Index: 40.4 (Flash) and 35.6 (Nano), placing both in the top-five open-weight bracket."
+      - "HN: 1,690 pts / 396 comments — biggest open-weight signal of the week outside Meta."
+    url: "https://mistral.ai/news/mistral-5/"
+    source: "mistral.ai"
+    tag: "models"
+    significance: 4
+
+  - title: "Google Ships Gemini Helium Five Weeks After Hydrogen — 40% Fewer Output Tokens at Same Price"
+    summary:
+      - "Dec 18 rollout to Gemini app, API, AI Studio, Antigravity, AI Mode in Search, and select Workspace surfaces for Pro/Ultra; replaces Hydrogen as the default model for Google's Gemini agent."
+      - "At default thinking, matches Hydrogen's intelligence score using 40%+ fewer output tokens; Google's internal coding evals show 20–30% cost cuts at medium thinking."
+      - "Brings back a 'minimal' thinking level for routing/labeling, plus five configurable thinking tiers; 1M-token context, function calling, computer use, parallel tool calls, and improved prompt-injection resistance."
+      - "Pricing holds at $1.50 / $7.50 per 1M input/output; model ID 'gemini-helium'. HN: 825 pts / 671 comments."
+    url: "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/"
+    source: "blog.google"
+    tag: "models"
+    significance: 4
+
+  - title: "Meta's Muse Glimmer 1.5 Puts a 30B Coding Agent on One Consumer GPU"
+    summary:
+      - "Dec 18 Apache-2.0 release of a 30B open-weights model built on the Muse Glimmer architecture; ships alongside 'muse-inference', an open-source local runtime optimized for the model."
+      - "Meta-reported DeepSWE v1.1: 74.1 at xhigh reasoning (vs 4.4 for Glimmer 1.0); handles text, images, and video, and a compressed build claims up to 1M tokens in memory on a 32GB machine."
+      - "Weights shipped in full precision plus INT4 and NVFP4 4-bit variants; Vercel's AI Gateway added hosted access on launch day."
+      - "HN: 767 pts / 245 comments. Independent benchmarks flag weak general-knowledge performance, strong agent/coding scores for the size."
+    url: "https://ai.meta.com/blog/muse-glimmer-1-5/"
+    source: "ai.meta.com"
+    tag: "open-source"
+    significance: 4
+
+  - title: "OpenAI's GPT-Live-1.2 Adds Full-Duplex Video to Voice Chat, Ships Skydive to Windows"
+    summary:
+      - "Dec 18 launch of GPT-Live-1.2 — simultaneous listen/speak/see over live video — now the default voice model for Plus, Pro, Business, and Enterprise in the iPhone app and available via API; a Quip variant covers Free and Go users."
+      - "Skydive, OpenAI's computer-control mode that watches your screen and drives apps while you talk, extended from Mac to Windows in the same release."
+      - "HN launch thread: 470 pts / 208 comments — overshadowed by the Anthropic backlash cluster but the biggest OpenAI product moment of the week."
+    url: "https://openai.com/index/introducing-gpt-live-1-2/"
+    source: "openai.com"
+    tag: "tools"
+    significance: 3
+
+  - title: "Anthropic Open-Sources Rattle, a Rust-Like Language That Proves Code Down to x86 Bytes"
+    summary:
+      - "Dec 17 research-preview drop: dependently typed language whose function contracts compile into machine-checked proofs holding all the way to x86-64 Linux executables."
+      - "Builds take 32 GiB of RAM and 4–6 hours; frontend (source → IR) is trusted rather than proved, and the README flags no security audit, known holes, no maintenance, no contributions."
+      - "Apache-2.0 on GitHub; crossed ~24,700 stars and 1,860 forks within three days of release — and an outside dev published three bugs in the 'verified' parser the day after launch."
+      - "HN: 793 pts / 441 comments for the launch; 560 pts / 148 comments for the parser-bugs follow-up."
+    url: "https://github.com/anthropics/rattle"
+    source: "github.com"
+    tag: "open-source"
+    significance: 3
