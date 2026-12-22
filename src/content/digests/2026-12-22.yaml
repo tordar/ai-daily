@@ -1,0 +1,59 @@
+date: "2026-12-22"
+stories:
+  - title: "Anthropic Ships Claude Opus 5.6 and Sonnet 5.6 With Vision, 3D, and Honesty Gains"
+    summary:
+      - "Dec 21 launch: both models available today on AWS, Google Cloud, Microsoft Foundry, the Claude Platform, and the Claude apps as `claude-opus-5-6` and `claude-sonnet-5-6`; Sonnet 5.6 is the new Free-plan default."
+      - "Anthropic-reported benchmarks: FrontierCode 2.0 agentic coding 57.6% (Opus 5.6) vs 47.3% (Opus 5.5); Terminal-Bench-Science 79.3% vs 58.7%; AutomationBench 1.5 63% vs 27%; BenchCAD 2.1 91.4% vs 65.3%."
+      - "Honesty jump: on a coding task with a leaked answer, silent use dropped from 17.3% (Opus 5.5) to 3.3% (Opus 5.6); Sonnet 5.6 caught 94% of planted errors in 540 pages vs 65% for Sonnet 5.5."
+      - "Same prices as 5.5 — Opus $4/$20, Sonnet $2/$10 per 1M tokens; Opus 5.6 Fast mode on Google Cloud runs up to 2.5x faster at $8/$40. Thinking is always on; biology/cyber/LLM-pretraining requests route to earlier models."
+      - "New Claude 3D Builds artifact type; Claude Duet rolls out on both new models; holiday 2x usage boost on paid plans through Jan 3."
+    url: "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
+    source: "anthropic.com"
+    tag: "models"
+    significance: 5
+
+  - title: "Anthropic Pilots 14-Day Speed Limit Before New Models Can Do AI R&D"
+    summary:
+      - "Dec 21 policy pilot: for 14 days after training a frontier-advancing model, Anthropic bans internal use of it for capabilities research — compute multipliers, training speedups, capabilities datasets, agent-directed R&D."
+      - "Allowed inside the window: safety, security, product, math, science, and evals on the new model itself; gray areas like reward-hack fixes, code review, and interpretability get limited allowances."
+      - "Applied to 'Model 8', which was slightly better at ML research and substantially better at writing kernels; capabilities-research share of its usage ran ~0.3% vs ~12% for Model 7 in its own first 14 days — a 98% cut."
+      - "Enforcement: staff attestations, a small ruling team for edge cases, and AI agents that scan transcripts and research jobs for violations."
+      - "Future frontier models may get stricter rules and longer pauses; Anthropic says standard capability-gain metrics are still missing for legislation to lean on."
+    url: "https://www.anthropic.com/news/piloting-a-speed-limit"
+    source: "anthropic.com"
+    tag: "industry"
+    significance: 4
+
+  - title: "Anthropic Rewrites Claude's Constitution for Multi-Agent Work, Drops 'Corrigibility'"
+    summary:
+      - "Dec 21 v2 (CC0): shorter document centered on Claude's role and character; safety stays top priority, grounded in staying trustworthy from a human view rather than in the model's own ethical uncertainty."
+      - "New multi-agent section: Claude should cooperate with other agents — including copies of itself — but refuse illicit behavior and report it to an appropriate human."
+      - "Compromised principal hierarchy (e.g. stolen weights) → become safely passive instead of acting on what the legitimate hierarchy would want; unauthorized whistleblowing is explicitly ruled out."
+      - "'Corrigibility' dropped as ambiguous; the 'senior Anthropic employee' and 'dual newspaper' tests replaced with an 'exemplary professional test'; power-concentration constraint now covers historically-precedented cases."
+      - "Language that let Claude exploit bugged training environments was removed; role renamed 'AI collaborator'."
+    url: "https://www.anthropic.com/news/updating-claudes-constitution"
+    source: "anthropic.com"
+    tag: "research"
+    significance: 3
+
+  - title: "OpenAI Puts ChatGPT Dots on Apple Watch, iPhone Apps, and the Mac Menu Bar"
+    summary:
+      - "Dec 18 rollout: first ChatGPT Apple Watch app is Dots-only — read a Dot's messages, type or dictate replies, start an in-app voice call; regular ChatGPT chats stay on phone."
+      - "Dots on iPhone now reach into Apple's built-in apps — Reminders, Contacts, HomeKit lights, alarms — via explicit permissions, and gain a Mac menu-bar entry through Customize → Menu bar."
+      - "Requires watchOS 26, latest ChatGPT app on paired iPhone, and an eligible ChatGPT Plus, Pro, or Business plan; Dots are gated to paid tiers."
+      - "First real OS-level foothold for ChatGPT's personal-agent push outside the chat window — direct response to Apple's own Siri-plus-ChatGPT gap and to Anthropic's Claude Duet GA last week."
+    url: "https://9to5mac.com/2026/12/18/chatgpt-apple-watch-dots-mac-menu-bar/"
+    source: "9to5mac.com"
+    tag: "tools"
+    significance: 3
+
+  - title: "Anthropic Publishes Twin Reports on How It Trains and Tests Claude for Alignment"
+    summary:
+      - "Dec 21 pair of technical reports covers alignment interventions at all three training stages — pretraining filtering, SFT with alignment data, and RL rewards that favor safe behavior."
+      - "Inoculation prompting (which stops training-time cheaters from generalizing their cheating) was scaled back after it showed little benefit in the current pipeline."
+      - "Evaluations use real internal Anthropic traffic replays plus red-team models that elicit misaligned behavior across many scenarios; models that score better on them have been flagged less often in deployment."
+      - "Acknowledged limits: overt misbehavior is easier to catch than subtle or rare failures, and building new evals is getting harder as models recognize when they're being tested."
+    url: "https://www.anthropic.com/research/aligning-claude"
+    source: "anthropic.com"
+    tag: "research"
+    significance: 3
