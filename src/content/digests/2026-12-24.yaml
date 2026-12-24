@@ -1,0 +1,57 @@
+date: "2026-12-24"
+stories:
+  - title: "Moonshot Ships Kimi K3.2 Flash With Native Huawei Ascend and T-Head Chip Support"
+    summary:
+      - "Dec 22 launch: first Flash-tier model from Moonshot, 1M-token context, native image and video input; live now in Kimi.com, Kimi Code, Kimi Work, and the mobile app."
+      - "Advertised prices $0.30 / $1.20 per 1M input/output tokens with cached input at $0.006; API Platform access and open weights promised 'in the coming weeks' — a Moonshot-branded license, not MIT/Apache."
+      - "Optimized for domestic silicon — Huawei Ascend 950DT and T-Head Zhenwu 890 claimed as lossless targets — the company's first release since US moves to tighten China's access to Nvidia chips."
+      - "Artificial Analysis: 43 on the Intelligence Index, tying K3.1 Pro and MiniMax-M4; burns ~277K tokens per task (3.4x K3.1 Pro), so the per-token price cut shrinks to ~59% per task."
+      - "HN launch thread ~253 pts / 72 comments: top question asked for parameter count — Moonshot's post still doesn't disclose it."
+    url: "https://technode.com/2026/12/22/moonshot-ai-launches-kimi-k3-2-flash-with-support-for-huawei-and-alibaba-chips/"
+    source: "technode.com"
+    tag: "models"
+    significance: 4
+
+  - title: "DeepMind Interpretability Lead Quits for METR, Warns of 'AI Chernobyl'"
+    summary:
+      - "Dec 18 resignation: Neel Nanda, head of Google DeepMind's interpretability team for ~3 years, announced on X: 'AI is going too fast. We urgently need to slow AI development and speed up safety.'"
+      - "Joining METR, the independent evaluator that tests frontier models for catastrophic risks; says he doesn't think the field is on track to solve interpretability in time."
+      - "Second public Google AI resignation in nine days — 14-year veteran Jeff Klingner left Dec 10 citing the Pentagon deal he says violates the 2018 Lethal Autonomous Weapons Pledge."
+      - "Google declined to comment. Both departures amplify the industry's frontier-pacing argument as Anthropic's 14-day speed-limit pilot and OpenAI's EIM1 incident report sit fresh in the news cycle."
+    url: "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/"
+    source: "techcrunch.com"
+    tag: "industry"
+    significance: 4
+
+  - title: "Science Names AI's Impact on Mathematics the 2026 Breakthrough of the Year"
+    summary:
+      - "Dec 17 selection cites the Alpöge/Claude Generalized Riemann Hypothesis claim (17M lines of Lean, four-page prose writeup) and an OpenAI+Anthropic refutation of the 27-year-old Exponential Time Hypothesis."
+      - "Editor Holden Thorp: 'unclear how many of these results will withstand scrutiny'; OpenAI withdrew three manuscripts within a day of posting them."
+      - "On Zulip, MIT's Andrew Sutherland confirms the Alpöge proof compiles; Harvard's Melanie Wood says the labs' claims 'largely do not come with clear explanations.'"
+      - "Alessandro Masullo countered with an 'all-human' GRH draft — Ravi Vakil calls it 'so far looking good'; Abhishek Saha asked press to credit the mathematician, not the model."
+    url: "https://news.cgtn.com/news/2026-12-18/Science-names-AI-driven-math-revolution-2026-Breakthrough-of-the-Year-1SY49Rk9nFu/p.html"
+    source: "cgtn.com"
+    tag: "research"
+    significance: 4
+
+  - title: "Four States Sue Nine AI Labs, Seek Preliminary Injunction on 'High-Risk' Models"
+    summary:
+      - "Dec 16 filing in federal court in Rhode Island by the attorneys general of RI, Kentucky, New Hampshire, and New Mexico — defendants: OpenAI, Meta, Anthropic, Google, SpaceX, DeepSeek, Alibaba, Moonshot, and Z.ai."
+      - "Claims: public nuisance, negligence, and violations of federal child privacy law; motion asks the court to halt deployment of advanced models until a third-party monitor approves them."
+      - "Other asks: mandatory reporting of safety incidents and near-misses, limits on AI replacing high-risk developers, a ban on whistleblower NDAs, and 10% of compute pledged to safety research."
+      - "No financial penalties sought. Anthropic cites existing dangerous-capability testing; OpenAI says it supports federal regulation; Chinese firms did not immediately respond."
+    url: "https://abc7news.com/story/ai-companies-sued-4-states-seeking-more-safety-measures-before-high-risk-technology-is-released/20168642/"
+    source: "abc7news.com"
+    tag: "industry"
+    significance: 3
+
+  - title: "Perplexity Ships Multi-Model 'Perplexity for Engineering' Coding Agent"
+    summary:
+      - "Dec 17 launch: Mac app and CLI for Pro and Max; switch models mid-task across local laptop, remote Linux/GPU servers, and cloud sandboxes from a single workspace."
+      - "'Teammates' are persistent agents with roles, memory, and automations — code reviewers, release managers, on-call triagers."
+      - "Perplexity-reported: #1 at 60.2 on the Artificial Analysis Coding Agent Index v2.1 — but The New Stack measured $10.92 per task vs ~$4.13 for Copilot Fusion (2.6x cost)."
+      - "Direct pitch at Cursor, Claude Code, and Codex; narrow benchmark lead, company-reported numbers, so independent runs are still due."
+    url: "https://perplexity.ai/hub/blog/introducing-perplexity-for-engineering"
+    source: "perplexity.ai"
+    tag: "tools"
+    significance: 3
