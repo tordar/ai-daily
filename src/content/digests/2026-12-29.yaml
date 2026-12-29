@@ -1,0 +1,61 @@
+date: "2026-12-29"
+stories:
+  - title: "Mistral Discloses Vibe Sandbox Breach 50 Days After November Intrusion"
+    summary:
+      - "Dec 24 email to some Vibe users: an unidentified intruder reached a limited number of Vibe sandboxes created on Nov 3–4, 2026; no data shared with Vibe after Nov 4 is affected."
+      - "Vibe Code Web provisions a per-user GitHub token inside each sandbox; coverage flags that code, API keys, and left-behind secrets may have been copied, though Mistral says it can't confirm what was taken."
+      - "Mistral says it blocked the intruder, revoked compromised system credentials, and decommissioned affected sandboxes — the public advisories page still didn't list the incident as of Dec 27 per ActuIA."
+      - "50-day gap between access and user notice; Mistral's data-processing addendum promises notification 'without undue delay' and sets no fixed hours, so the customer's own GDPR 72-hour clock may start before Mistral's email arrives."
+      - "Recommended for devs who ran Vibe Code Web in the first week of November: audit commits pushed since Nov 3, rotate any credentials that lived in the sandbox, and revoke the Vibe authorization in github.com/settings/applications."
+    url: "https://www.actuia.com/en/news/mistral-ai-warns-some-vibe-users-of-an-intrusion-in-early-november/"
+    source: "actuia.com"
+    tag: "industry"
+    significance: 4
+
+  - title: "China's Daily AI Token Use Hits 1.2 Quadrillion — 2.4× in Six Months"
+    summary:
+      - "Dec 27 figure from China's National Data Administration via Xinhua and CGTN: Chinese models produced an average of 1.2 quadrillion tokens a day at the end of November 2026."
+      - "Trajectory: 100 billion/day start-2024 → 100 trillion end-2025 → 140 trillion in March → 500 trillion in June → 1.2 quadrillion end-November — more than a doubling in six months."
+      - "A separate CAICT corporate-survey estimate pegged daily consumption at 970 trillion in September, seven times the December 2025 baseline — different methodology, same slope."
+      - "SCMP notes the running figure now exceeds training-time token counts for individual Chinese frontier runs — inference, not pretraining, is the compute line that's exploding."
+      - "NDA also floated draft metering and billing standards for AI tokens this quarter, signaling the start of regulated token accounting for domestic model providers."
+    url: "https://news.cgtn.com/news/2026-12-27/China-s-daily-token-usage-tops-1-2-quadrillion-1Tdvzwvkw92/p.html"
+    source: "cgtn.com"
+    tag: "industry"
+    significance: 3
+
+  - title: "Japan's Cabinet Approves ¥1.23 Trillion FY27 Package for Chips and AI"
+    summary:
+      - "Dec 26 Cabinet-approved initial FY27 budget allocates ~¥1.23 trillion ($7.9B) for semiconductor capacity, AI foundation models, data infrastructure, and 'physical AI.'"
+      - "Rapidus gets an additional ¥150 billion in FY27, bringing cumulative government support for the 2nm foundry to about ¥250 billion through FY26–FY27."
+      - "Yomiuri-sourced reports put the broader chip+AI package at ¥1.9 trillion when a reported ¥857.7 billion Nvidia-GPU subsidy for Noetra, a domestic AI model builder, is included."
+      - "Rapidus's CEO is holding to a 2nm mass-production window of late 2027 to early 2028; trial production is already underway."
+      - "Bloomberg frames the fiscal-2027 figure as roughly quadrupling the prior cycle's chip+AI commitment; the budget still needs Diet approval early next year."
+    url: "https://finance.yahoo.com/news/japan-allocates-7-9bn-advanced-133953281.html"
+    source: "yahoo.com"
+    tag: "industry"
+    significance: 3
+
+  - title: "Five US States' AI Rules Take Effect Jan 1 — Colorado Leads With SB 26-189"
+    summary:
+      - "Colorado SB 26-189 replaces the 2024 Colorado AI Act on Jan 1, 2027: mandates disclosure and documentation for automated decisions in hiring, lending, housing, and other consequential matters."
+      - "Colorado HB 26-1263 (public-facing AI chatbots) and California AB-1609 (customer-service chatbots) also kick in Jan 1 — both lean on disclosure rather than audits."
+      - "California's CPPA ADMT rules on automated decision-making tech require full business compliance by Jan 1, closing a 12-month grace period that began Jan 1, 2026."
+      - "Connecticut, Washington, and New York round out the five states with AI provisions starting Jan 1; the Morrison Foerster calendar counts 6 individual laws across them."
+      - "Trend Bloomberg Government flags: states dropping bias-audit mandates in favor of transparency obligations — Colorado explicitly scrapped the 2024 audit regime inside SB 26-189."
+    url: "https://www.mofo.com/resources/insights/261202-us-ai-laws-2027-regulatory-calendar"
+    source: "mofo.com"
+    tag: "industry"
+    significance: 3
+
+  - title: "BIS Cloud-Chip Rule Hits Its 90-Day Compliance Deadline on Feb 17"
+    summary:
+      - "Interim Final Rule published in the Federal Register Nov 19, 2026: data centers outside the US that provide covered compute to any Chinese-headquartered entity now require a BIS license."
+      - "Compliance deadline for existing third-country data centers to obtain those licenses: Feb 17, 2027 — the 90-day grace clock runs out in the first half of February."
+      - "Threshold is 12 million aggregate TPP across linked sites; Holland & Knight flags that many major global data centers are likely over it today."
+      - "License reach covers Country Groups D:1, D:4, D:5 plus the UAE, with coverage flagged in Indonesia, Malaysia, Singapore, Thailand, and Brazil as the practical focus."
+      - "IFR also formally rescinds the January 2025 AI Diffusion Rule; public comment period closes January 19, 2027."
+    url: "https://www.nortonrosefulbright.com/en/insights/publications/2026/12/us-expands-advanced-computing-export-controls-to-address-remote-access-and-diversion-risks"
+    source: "nortonrosefulbright.com"
+    tag: "industry"
+    significance: 3
