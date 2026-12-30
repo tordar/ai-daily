@@ -1,0 +1,70 @@
+date: "2026-12-30"
+stories:
+  - title: "Anthropic Pulls Claude Desktop's Hidden 'Umber Finch' Device Scanner After Researchers Decrypt It"
+    summary:
+      - "Encrypted module resources/umber-finch.bin in Claude Desktop ran silently on under 10% of Free/Pro/Max/Ultra accounts; LiteLoaderCC researchers decrypted it and found 153 system queries producing a 136-field report (hardware IDs, open ports, antivirus presence, running processes)."
+      - "Addy Osmani (Claude Code, Anthropic) said on X it was a short test to detect account farms and resellers, did not read chats, and that he pushed to disable it once he learned of it; no formal company statement yet."
+      - "Dec 28 Claude Desktop patch 19.39161.8 reportedly ships without the .bin; Anthropic has not published the field list, said how many accounts were sampled, or what happened to data already collected."
+      - "Critics (Bleeping Computer, Digital Trends, Inc) flag that the privacy policy covers 'device identifiers' for fraud prevention but doesn't mention keystroke counts or antivirus checks, and that users couldn't opt out of a scanner they didn't know existed."
+      - "Context: ships the same week OpenAI's EIM-1 incident report (Dec 23) blamed an employee for removing safeguards — two frontier labs in one week caught running code their own policy pages don't describe."
+    url: "https://www.bleepingcomputer.com/news/security/anthropic-removes-claude-app-system-scanner-after-backlash/"
+    source: "bleepingcomputer.com"
+    tag: "tools"
+    significance: 5
+
+  - title: "Trump Refuses to Sign AI Chip Export Bill, Lets It Become Law by Pocket-Inaction"
+    summary:
+      - "Dec 27 Truth Social post: Trump calls the Export Controls Modernization Act of 2026 (S.6088) 'unnecessary' and says he'll take no action; the 10-day clock (excluding Sundays) expires Dec 28, so the bill becomes law without his signature."
+      - "Package bundles the AI OVERWATCH Act, Chip Security Act, and MATCH Act — raises civil penalty from $300K to $1.2M per violation, extends statute of limitations to 10 years, and requires exported AI chips to carry location-verification tech."
+      - "Covers remote cloud access to US-jurisdiction chips, bans sales of Nvidia's most advanced Blackwell SKUs to China, and makes Congress — not the executive — the gatekeeper for approvals of chip sales to Chinese buyers."
+      - "House passed 331-0 on Dec 21 after Senate unanimous consent Dec 20; this is the first time since 2018 export-controls legislation passes both chambers without a single recorded 'no' vote."
+      - "Nvidia closed 2026 trading down ~24% YTD at $141.83 (Macrotrends), about 50% below its October record; dev-facing effect lands in Q1 when BIS has to publish location-verification specs and cloud-provider rules."
+    url: "https://www.washingtontimes.com/news/2026/dec/27/donald-trump-says-wont-sign-chips-export-control-bill-become-law/"
+    source: "washingtontimes.com"
+    tag: "industry"
+    significance: 4
+
+  - title: "Google DeepMind Adds Cryptanalysis Safeguards to Gemini Carbon and Neon"
+    summary:
+      - "Dec 27 DeepMind post: Gemini Carbon and Neon now refuse requests to break 'widely used' cryptographic schemes, weaken underlying hardness assumptions, or narrow the gap between computational complexity classes."
+      - "Generative AI Prohibited Use Policy update makes the ban explicit in January; defender use cases (porting code to PQC, auditing crypto libraries) and textbook study of cryptanalysis stay allowed."
+      - "Third frontier lab in three weeks to add this gate: Anthropic banned Claude from devising new cryptographic attacks on Dec 8; OpenAI's usage policy added the same ban on Dec 17."
+      - "Google concedes 'AI-based guardrails for dual-use operations such as cryptanalysis can occasionally result in unnecessary refusals' and gives no refusal rate or appeal mechanism."
+    url: "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/"
+    source: "deepmind.google"
+    tag: "models"
+    significance: 3
+
+  - title: "Singapore Files First Criminal Charges Against Megaspeed in $162M Nvidia Chip-Smuggling Case"
+    summary:
+      - "Dec 28 charges: Singapore prosecutors allege Megaspeed International conspired with Aperia International to transfer 576 Nvidia-chip servers worth S$222M (~$161.8M) to Superphi Pte Ltd for onward routing, under the Corruption, Drug Trafficking and Other Serious Crimes Act."
+      - "Max penalty S$1M per charge or twice the value of illegal proceeds — whichever is larger; case adjourned to Feb 22, 2027."
+      - "Megaspeed is the 7th company charged in Singapore's wider probe; five individuals also prosecuted. Nvidia says it has found no evidence directly linking Megaspeed to smuggling."
+      - "Lands the same day the US Export Controls Modernization Act becomes law — Singapore moves first on criminal enforcement while Washington switches to a legislative, chamber-approved licensing regime."
+    url: "https://www.aljazeera.com/economy/2026/12/28/singapore-charges-megaspeed-with-illegally-transferring-nvidia-chips"
+    source: "aljazeera.com"
+    tag: "industry"
+    significance: 3
+
+  - title: "China Begins First Reading of Comprehensive 81-Article AI Law"
+    summary:
+      - "Dec 28 submission to the 26th session of the 14th NPC Standing Committee (Dec 28–31): 81 articles across 6 chapters covering tiered, risk-categorized governance, safety/security obligations, and international cooperation."
+      - "First unified AI statute in China; replaces the piecemeal approach built from the 2023 generative-AI measures, the Oct 2025 cybersecurity-law AI clause (effective Jan 1, 2026), and sector rules."
+      - "Full draft text not public at first reading per SCMP; Chinese draft laws typically run two to three readings plus a public-consultation window before a final vote, so earliest adoption is late 2027."
+      - "Follows China's National Data Administration disclosure Dec 27 that domestic models now generate 1.2 quadrillion tokens/day — regulators are catching up to a usage curve that's 12× the start-of-year number."
+    url: "https://www.scmp.com/news/china/politics/article/3379549/chinas-top-legislature-begins-reviewing-first-comprehensive-ai-law"
+    source: "scmp.com"
+    tag: "industry"
+    significance: 3
+
+  - title: "DeepSeek V4.1-Flash-1214 Changelog Confirms Dual-Chip Training on Nvidia + Huawei Ascend 950DT"
+    summary:
+      - "DeepSeek's release notes (Dec 14 drop, resurfaced in Dec 29 Nikkei/SCMP coverage): first time the company names Huawei hardware in a training statement — co-trained on Nvidia GPUs and Ascend 950DT."
+      - "Internal Ascend-kernel benchmark: V4-Pro 6.7% → V4.1-Flash-1017 50.0% → V4.1-Flash-1214 65.3%, a 3.57× speedup for the kernels the company considers 'indispensable' on Ascend."
+      - "DeepSeek also shipped production inference code for running V4.1-Flash on Ascend 950DT; NVIDIA NeMo AutoModel page lists V4.1-Flash for Nvidia serving, so the weights are the same artifact on both stacks."
+      - "What's not disclosed: which Nvidia SKUs were used, the training-time token split between the two chip families, or which stage (pretrain vs. post-train) ran where."
+      - "Lands two days after US chip-export legislation passes — DeepSeek signaling it can keep shipping frontier open-weights regardless of which Nvidia SKUs stay available for Chinese buyers."
+    url: "https://wccftech.com/deepseek-built-an-internal-benchmark-that-tests-how-well-v4-1-flash-writes-indispensable-code-for-huaweis-ascend-950dt-accelerators-amidst-chinas-ai-chip-push/"
+    source: "wccftech.com"
+    tag: "open-source"
+    significance: 3
